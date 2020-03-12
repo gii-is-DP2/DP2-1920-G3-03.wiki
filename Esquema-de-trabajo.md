@@ -1,5 +1,5 @@
 ## Gestión de la Historias de Usuario:
-### Creación de las tareas para la HU
+### Creación de las tareas
 * Crear issues con nombre _HUXX-NombreDeLaTarea_ donde _XX_ es el número de la historia de usuario correspondiente.
 * Asignar etiqueta de la pareja.
 ### Desarrollo de la tareas
