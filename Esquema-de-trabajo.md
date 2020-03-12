@@ -2,7 +2,7 @@
 ### Creación de las tareas
 * Crear issues con nombre _HUXX-NombreDeLaTarea_ donde _XX_ es el número de la historia de usuario correspondiente.
 * Asignar etiqueta de la pareja.
-### Desarrollo de la tareas
+### Desarrollo de las tareas
 * Pasar las tareas por las distintas etapas hasta cerrarlas.
 * Actualizar HU y sus escenarios correspondientes en la rama **develop**.
   * Hay que ser **específico**.
@@ -16,8 +16,11 @@
 ### Branching
 * Ramas principales: master y develop.
 * Solo se mergeará **develop a master** al acabar el sprint.
-* Por cada tarea crear una subrama **a partir de develop** con nombre _feature/HUXX_nombreTarea_ donde _XX_ es el número de la HU correspondiente.
+* Por cada tarea crear una subrama **a partir de develop** con nombre _feature/HUXX_nombre_tarea_ donde _XX_ es el número de la HU correspondiente.
 * Una vez cerrada la tarea se mergeará la subrama **a develop**.
 ### Commits
 * Siempre hacer **commit and push** de la subrama cuando se hayan hecho cambios relevantes y sin errores en el código.
 * Los commits tienen que seguir la estructura _#numeroIssue descripción_.
+### Recomendaciones
+* Cada vez que se implemente código testeable hacer sus tests lo antes posible.
+* No seguir implementando tareas sin haber realizado los tests correspondientes.
