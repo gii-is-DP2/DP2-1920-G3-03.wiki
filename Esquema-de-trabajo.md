@@ -14,7 +14,10 @@
 * Si esta no encuentras errores, se cambiará el estado de la HU a **TERMINADA**.
 ## Gestión del código
 ### Branching
-* Ramas principales: **master** y **develop**.
+* Ramas principales: master y develop.
 * Solo se mergeará **develop a master** al acabar el sprint.
 * Por cada tarea crear una subrama **a partir de develop** con nombre _feature/numeroIssue_nombreTarea_.
 * Una vez terminada y revisada la tarea, si no hay errores se mergeará la subrama **a develop**.
+### Commits
+* Siempre hacer **commit and push** de la subrama cuando se hayan hecho cambios relevantes y sin errores en el código.
+* Los commits tienen que seguir la estructura _#numeroIssue descripción_.
