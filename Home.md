@@ -2,4 +2,4 @@
 * [Modelado Conceptual](https://app.diagrams.net/#G1qxLdq69l_XjOMLyCpRy48iJhPSuRFc-f)
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1-mP7vgruDpIj8CKCvBVDqFyz_7dwrxKCtpqvso2JObE/edit#gid=0)
 * [Contador Esfuerzo Dedicado](https://docs.google.com/spreadsheets/d/1jbJnSilCwHPl17SKoCsF2YmVKAUaUYSlCQ9Jfgw4vy8/edit#gid=0)
-* [Norma del proyecto](https://drive.google.com/drive/u/1/folders/1_XmSGr-1sqvG6wkdhPXNMk6hu33guA9K)
+* [Norma del proyecto](https://www.luminpdf.com/viewer/5e6a32a1d0eccf0011a3c200)
