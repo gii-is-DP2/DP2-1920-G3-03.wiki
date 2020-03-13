@@ -9,7 +9,6 @@
   * Poner todos los **datos** que sean **relevantes**.
   * En el caso de ser una HU de visualización de diagrama **acompañar con imagen** de como debería de verse.
 ### Gestión del Product Backlog
-* Estimar las fechas de finalización de las HU en el Product Backlog. 
 * Durante el desarrollo de la HU actualizar su estado a **EN CURSO** en el [Product Backlog](https://docs.google.com/spreadsheets/d/1-mP7vgruDpIj8CKCvBVDqFyz_7dwrxKCtpqvso2JObE/edit#gid=0).
 * Cuando se hayan completado todas las tareas de la HU , cambiar su estado a **TESTING** para que otra pareja compruebe que la HU se ha satisfecho correctamente.
 * Si esta no encuentras problemas, se cambiará el estado de la HU a **TERMINADA**.
